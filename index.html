@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D &amp; D Piping Specialties Inc. | Concept Homepage</title>
+<meta name="description" content="Project consulting, fabrication and installation on carbon, stainless and Inconel piping. Qualified welders for API 1104 and ASME B31.3.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07090c;--panel:rgba(13,17,23,.74);--line:rgba(255,255,255,.1);--text:#e9eef3;--muted:#9aa6b2;--red:#e32119;--red2:#ff4a3d;--steel:#c9d1d9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Barlow',system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
+body.no-gl #gl{display:none}
+body.no-gl{background:radial-gradient(1200px 700px at 70% 10%,#1b2430,#07090c)}
+.vignette{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 60% 45%,transparent 35%,rgba(7,9,12,.78) 100%)}
+main,footer{position:relative;z-index:2}
+h1,h2,h3,.cond{font-family:'Barlow Condensed',Impact,sans-serif;text-transform:uppercase;line-height:.98;letter-spacing:.01em}
+h1{font-size:clamp(3.1rem,8.6vw,7.4rem);font-weight:800}
+h2{font-size:clamp(2.3rem,5vw,3.9rem);font-weight:800;margin:.7rem 0 1rem}
+h3{font-size:1.55rem;font-weight:700;letter-spacing:.03em}
+.red{color:var(--red2)}
+.eyebrow{color:var(--red2);font-weight:600;letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;display:flex;align-items:center;gap:.7rem}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--red)}
+.lead{color:#c3ccd5;font-size:1.12rem;max-width:56ch}
+.muted{color:var(--muted)}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+section{min-height:100vh;display:flex;align-items:center;padding:120px 0 90px}
+.side-r{margin-left:auto;width:min(640px,100%)}
+.side-l{width:min(640px,100%)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);padding:26px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:15px 26px;border-radius:6px;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.09em;text-transform:uppercase;font-size:1.08rem;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer;border:0}
+.btn.primary{background:var(--red);color:#fff}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px -6px rgba(227,33,25,.7);background:#f02a21}
+.btn.ghost{border:1px solid rgba(255,255,255,.28);color:#fff;background:rgba(255,255,255,.03)}
+.btn.ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:rgba(255,255,255,.04);padding:6px 12px;border-radius:99px;font-size:.82rem;letter-spacing:.06em;color:#d5dce3}
+.chip.hot{border-color:rgba(227,33,25,.6);color:#ffb3ad;background:rgba(227,33,25,.1)}
+
+/* nav */
+nav.top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px max(4vw,18px);background:linear-gradient(rgba(7,9,12,.92),rgba(7,9,12,0));backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:42px;height:42px;flex:none}
+.logo b{font-family:'Barlow Condensed',sans-serif;font-size:1.5rem;letter-spacing:.04em;line-height:1;text-transform:uppercase;display:block}
+.logo small{display:block;color:var(--muted);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase}
+.links{display:flex;gap:26px;align-items:center}
+.links a{text-decoration:none;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:#cfd6dd;transition:color .2s}
+.links a:hover{color:#fff}
+.links .btn{padding:10px 18px;font-size:.95rem}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--red),#ff8a3d);z-index:30}
+
+/* hero */
+.hero .wrap{display:block}
+.hero-copy{max-width:660px}
+.hero h1{margin:1rem 0 1.4rem}
+.hero .lead{margin-bottom:1.8rem}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:1.8rem}
+.scroll-hint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:8px}
+.scroll-hint i{width:1px;height:34px;background:linear-gradient(var(--red),transparent);animation:drip 1.8s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.hero{position:relative}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(7,9,12,.88) 0%,rgba(7,9,12,.62) 38%,rgba(7,9,12,0) 68%)}
+.hero .wrap,.hero .scroll-hint{position:relative;z-index:1}
+.hero .scroll-hint{position:absolute}
+
+/* ticker */
+.ticker{position:relative;z-index:2;overflow:hidden;border-block:1px solid var(--line);background:rgba(7,9,12,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:16px 0}
+.tk{display:flex;width:max-content;gap:46px;animation:tk 34s linear infinite}
+.tk span{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.3rem;letter-spacing:.14em;text-transform:uppercase;color:#aeb8c2;display:flex;align-items:center;gap:46px;white-space:nowrap}
+.tk span::after{content:"";width:8px;height:8px;background:var(--red);transform:rotate(45deg)}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* cards */
+.card{position:relative;transition:transform .2s ease,border-color .3s,background .3s;transform-style:preserve-3d;will-change:transform}
+.card:hover{border-color:rgba(227,33,25,.7);background:rgba(20,24,32,.84)}
+.card .num{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:2.2rem;color:rgba(255,255,255,.12);line-height:1;position:absolute;right:18px;top:12px}
+.card .num+h3{padding-right:2.4rem}
+.card h3{margin-bottom:.5rem}
+.card p{color:#b4bec8;font-size:.98rem;margin-bottom:1rem}
+.swatch{width:46px;height:46px;border-radius:50%;margin-bottom:16px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15),0 6px 18px rgba(0,0,0,.5)}
+.sw-c{background:radial-gradient(circle at 30% 25%,#7b848e,#2a2f36 60%,#14171b)}
+.sw-s{background:radial-gradient(circle at 30% 25%,#fff,#bcc6d0 45%,#6c7783)}
+.sw-i{background:radial-gradient(circle at 30% 25%,#b79c80,#6a5846 55%,#2e251d)}
+.mat-row{display:grid;gap:14px}
+.hint{font-size:.8rem;color:var(--muted);margin-top:14px;letter-spacing:.04em}
+
+/* quality */
+.checks{list-style:none;display:grid;gap:12px;margin:18px 0 0}
+.checks li{display:flex;gap:12px;align-items:flex-start;color:#cdd5dc}
+.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3.2 3.2L15 6.8' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
+.stat{padding:18px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03)}
+.stat b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:3rem;font-weight:800;line-height:1;color:#fff}
+.stat span{color:var(--muted);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.foot{font-size:.74rem;color:#7d8996;margin-top:12px}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:30px;position:relative}
+.step{padding:22px 20px}
+.step .n{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:3.4rem;line-height:1;background:linear-gradient(var(--red2),#ff9a4d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.step h3{font-size:1.3rem;margin:.4rem 0}
+.step p{font-size:.92rem;color:#b4bec8}
+
+/* projects */
+.thumb{height:150px;border-radius:10px;margin-bottom:16px;position:relative;overflow:hidden;background:linear-gradient(135deg,#1b2430,#0c1015)}
+.thumb::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.05) 46px 48px),repeating-linear-gradient(0deg,transparent 0 46px,rgba(255,255,255,.05) 46px 48px)}
+.thumb i{position:absolute;display:block;border-radius:99px;background:linear-gradient(#e7edf3,#7d8995 55%,#3b434c)}
+.thumb i.h{height:16px;left:-5%;width:110%}
+.thumb i.v{width:16px;top:-5%;height:110%}
+.thumb em{position:absolute;right:12px;bottom:10px;font-style:normal;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:#aab4be;background:rgba(0,0,0,.55);padding:4px 8px;border-radius:99px}
+.proj .chips{margin-top:6px}
+.ind{margin-top:26px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:20px;align-items:start}
+form{display:grid;gap:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+input,select,textarea{width:100%;background:rgba(0,0,0,.45);border:1px solid var(--line);border-radius:8px;color:#fff;padding:13px 14px;font:inherit;font-size:1rem;letter-spacing:0;text-transform:none;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 3px rgba(227,33,25,.25)}
+textarea{min-height:110px;resize:vertical}
+input[type=file]{padding:10px}
+select option{background:#10151b}
+.info p{margin-bottom:16px}
+.info b{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--red2);margin-bottom:2px}
+.info a{text-decoration:none;font-size:1.3rem;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.04em}
+#ok{display:none;padding:14px;border-radius:8px;background:rgba(40,160,90,.15);border:1px solid rgba(40,160,90,.5);color:#b6f0cc}
+footer{border-top:1px solid var(--line);background:rgba(7,9,12,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:28px 0 70px;color:var(--muted);font-size:.86rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.demo-tag{position:fixed;left:14px;bottom:14px;z-index:40;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#cfd6dd;background:rgba(0,0,0,.65);border:1px solid var(--line);padding:6px 11px;border-radius:99px;pointer-events:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+@media(max-width:980px){
+  .steps{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .g3{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+  .links a:not(.btn){display:none}
+  section{padding:100px 0 70px}
+  .g2,.row2,.stats{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .logo small{display:none}
+  .side-r,.side-l{width:100%}
+}
+@media(prefers-reduced-motion:reduce){.tk{animation:none}.rv{transition:none;opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div class="vignette"></div>
+<div id="bar"></div>
+<div class="demo-tag">Concept demo &middot; sample content</div>
+
+<nav class="top">
+  <a class="logo" href="#top" aria-label="D &amp; D Piping Specialties Inc.">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#10151b" stroke="#e32119" stroke-width="2.5"/><rect x="6" y="21" width="36" height="6" fill="#c9d1d9"/><rect x="19" y="14" width="10" height="20" rx="2" fill="#2a3037" stroke="#e32119" stroke-width="1.5"/><rect x="22.5" y="7" width="3" height="8" fill="#c9d1d9"/><rect x="15" y="5" width="18" height="3.5" rx="1.7" fill="#e32119"/></svg>
+    <span><b>D &amp; D Piping</b><small>Specialties Inc.</small></span>
+  </a>
+  <div class="links">
+    <a href="#materials">Materials</a>
+    <a href="#services">Services</a>
+    <a href="#quality">Quality</a>
+    <a href="#process">Process</a>
+    <a href="#projects">Projects</a>
+    <a class="btn primary" href="#rfq">Get a quote</a>
+  </div>
+</nav>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" data-cam>
+    <div class="wrap">
+      <div class="hero-copy">
+        <div class="eyebrow rv">Piping Specialties &amp; Engineering</div>
+        <h1 class="rv d1">Precision piping.<br><span class="red">Built to code.</span></h1>
+        <p class="lead rv d2">Project consulting, fabrication and installation on carbon, stainless and corrosion resistant Inconel. Qualified welders for API 1104 and ASME B31.3, plus design-build specialists in pre-fab piping components.</p>
+        <div class="cta rv d3">
+          <a class="btn primary" href="#rfq">Request a quote &rarr;</a>
+          <a class="btn ghost" href="tel:+12547156190">Call +1 254-715-6190</a>
+        </div>
+        <div class="chips rv d4">
+          <span class="chip hot">API 1104</span><span class="chip hot">ASME B31.3</span><span class="chip">Pre-fab spools</span><span class="chip">Design-build</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">Scroll<i></i></div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="tk">
+      <span>Carbon steel</span><span>Stainless steel</span><span>Inconel</span><span>API 1104</span><span>ASME B31.3</span><span>Pre-fab spools</span><span>Design-build</span><span>Field installation</span>
+      <span>Carbon steel</span><span>Stainless steel</span><span>Inconel</span><span>API 1104</span><span>ASME B31.3</span><span>Pre-fab spools</span><span>Design-build</span><span>Field installation</span>
+    </div>
+  </div>
+
+  <!-- MATERIALS -->
+  <section id="materials" data-cam>
+    <div class="wrap">
+      <div class="side-r">
+        <div class="eyebrow rv">Materials</div>
+        <h2 class="rv d1">Three alloys.<br>One standard of work.</h2>
+        <p class="lead rv d2" style="margin-bottom:22px">From everyday utility lines to aggressive chemical service, we weld and fabricate the metals your process depends on.</p>
+        <div class="mat-row">
+          <div class="panel card tilt rv d2" data-mat="carbon">
+            <div class="swatch sw-c"></div><h3>Carbon steel</h3>
+            <p>The workhorse of process piping. Cost effective for hydrocarbon, steam and utility lines.</p>
+            <div class="chips"><span class="chip">Process</span><span class="chip">Utility</span><span class="chip">Structural supports</span></div>
+          </div>
+          <div class="panel card tilt rv d3" data-mat="stainless">
+            <div class="swatch sw-s"></div><h3>Stainless steel</h3>
+            <p>Clean, corrosion resistant lines for chemical, food and cryogenic service with careful purging and finishing.</p>
+            <div class="chips"><span class="chip">304 / 316L</span><span class="chip">Purged welds</span><span class="chip">Passivated</span></div>
+          </div>
+          <div class="panel card tilt rv d4" data-mat="inconel">
+            <div class="swatch sw-i"></div><h3>Inconel</h3>
+            <p>Nickel alloy piping for extreme heat and aggressive chemistry, welded by qualified specialists.</p>
+            <div class="chips"><span class="chip">High temperature</span><span class="chip">Corrosive service</span><span class="chip">Qualified procedures</span></div>
+          </div>
+        </div>
+        <p class="hint">Hover a card to light up that line in the 3D scene.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" data-cam>
+    <div class="wrap">
+      <div class="side-l">
+        <div class="eyebrow rv">What we do</div>
+        <h2 class="rv d1">From first sketch<br>to final weld.</h2>
+        <div class="grid g2" style="margin-top:22px">
+          <div class="panel card tilt rv d1"><span class="num">01</span><h3>Project consulting</h3><p>Scope review, material selection, constructability and schedule advice before steel is cut.</p></div>
+          <div class="panel card tilt rv d2"><span class="num">02</span><h3>Fabrication</h3><p>Shop built spools in carbon, stainless and Inconel with documented welding and fit-up.</p></div>
+          <div class="panel card tilt rv d3"><span class="num">03</span><h3>Field installation</h3><p>Experienced crews who set, align and tie in piping safely in live or new plant environments.</p></div>
+          <div class="panel card tilt rv d4"><span class="num">04</span><h3>Design-build pre-fab</h3><p>Pre-fab piping components designed and built to your drawings, ready to drop in and bolt up.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUALITY -->
+  <section id="quality" data-cam>
+    <div class="wrap">
+      <div class="side-r">
+        <div class="eyebrow rv">Quality</div>
+        <h2 class="rv d1">Qualified.<br>Documented. Traceable.</h2>
+        <div class="panel rv d2">
+          <ul class="checks">
+            <li>Welders qualified to API 1104</li>
+            <li>Process piping built to ASME B31.3</li>
+            <li>Written weld procedures and welder records on file</li>
+            <li>Material traceability from mill cert to finished spool</li>
+            <li>Inspection and pressure test coordination</li>
+            <li>Safety first culture on every shop and field job</li>
+          </ul>
+          <div class="stats">
+            <div class="stat"><b data-count="25" data-suffix="+">0</b><span>Years experience</span></div>
+            <div class="stat"><b data-count="1200" data-suffix="+">0</b><span>Spools fabricated</span></div>
+            <div class="stat"><b data-count="40" data-suffix="+">0</b><span>Qualified welders</span></div>
+            <div class="stat"><b data-count="98" data-suffix="%">0</b><span>On-time delivery</span></div>
+          </div>
+          <p class="foot">Sample figures for demo purposes only.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" data-cam>
+    <div class="wrap">
+      <div class="eyebrow rv">How we work</div>
+      <h2 class="rv d1">Five steps. No surprises.</h2>
+      <div class="steps">
+        <div class="panel step rv d1"><div class="n">01</div><h3>Consult</h3><p>We review drawings, specs and schedule and flag issues early.</p></div>
+        <div class="panel step rv d2"><div class="n">02</div><h3>Design &amp; spool</h3><p>Isometrics and spool drawings with clear cut lists and weld maps.</p></div>
+        <div class="panel step rv d3"><div class="n">03</div><h3>Fabricate</h3><p>Shop welding in controlled conditions with traceable materials.</p></div>
+        <div class="panel step rv d4"><div class="n">04</div><h3>Inspect &amp; test</h3><p>Visual, NDE coordination and pressure testing with full records.</p></div>
+        <div class="panel step rv d4"><div class="n">05</div><h3>Install</h3><p>Delivery, field fit-up and tie-in by crews who know the work.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" data-cam>
+    <div class="wrap">
+      <div class="eyebrow rv">Selected work</div>
+      <h2 class="rv d1">Built for tough service.</h2>
+      <div class="grid g3" style="margin-top:22px">
+        <div class="panel card tilt proj rv d1">
+          <div class="thumb"><i class="h" style="top:44%"></i><i class="v" style="left:30%"></i><i class="h" style="top:72%;width:60%"></i><em>Sample project</em></div>
+          <h3>Inconel transfer line</h3>
+          <p>Fabrication and installation of a high temperature Inconel line for a chemical process unit.</p>
+          <div class="chips"><span class="chip">Inconel</span><span class="chip">ASME B31.3</span></div>
+        </div>
+        <div class="panel card tilt proj rv d2">
+          <div class="thumb"><i class="h" style="top:30%"></i><i class="h" style="top:58%"></i><i class="v" style="left:62%"></i><em>Sample project</em></div>
+          <h3>Pre-fab spool package</h3>
+          <p>Design-build pre-fab carbon and stainless spools delivered in sequence to a plant turnaround.</p>
+          <div class="chips"><span class="chip">Pre-fab</span><span class="chip">Stainless</span></div>
+        </div>
+        <div class="panel card tilt proj rv d3">
+          <div class="thumb"><i class="v" style="left:22%"></i><i class="v" style="left:70%"></i><i class="h" style="top:50%"></i><em>Sample project</em></div>
+          <h3>Pipeline tie-in</h3>
+          <p>Field welding to API 1104 for a midstream tie-in completed within the shutdown window.</p>
+          <div class="chips"><span class="chip">API 1104</span><span class="chip">Field crew</span></div>
+        </div>
+      </div>
+      <div class="ind rv">
+        <div class="eyebrow" style="margin-bottom:12px">Industries served</div>
+        <div class="chips"><span class="chip">Refining &amp; petrochemical</span><span class="chip">Power generation</span><span class="chip">Midstream &amp; pipelines</span><span class="chip">Chemical processing</span><span class="chip">Water &amp; wastewater</span><span class="chip">Food &amp; beverage</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="rfq" data-cam>
+    <div class="wrap">
+      <div class="eyebrow rv">Request for quote</div>
+      <h2 class="rv d1">Send us your scope.</h2>
+      <div class="contact-grid" style="margin-top:20px">
+        <div class="panel rv d2">
+          <form id="rfqForm">
+            <div class="row2">
+              <label>Name<input required name="name" placeholder="Your name"></label>
+              <label>Company<input name="company" placeholder="Company"></label>
+            </div>
+            <div class="row2">
+              <label>Email<input required type="email" name="email" placeholder="you@company.com"></label>
+              <label>Phone<input name="phone" placeholder="Phone"></label>
+            </div>
+            <label>Material
+              <select name="material"><option>Carbon steel</option><option>Stainless steel</option><option>Inconel</option><option>Mixed / not sure</option></select>
+            </label>
+            <label>Scope of work<textarea name="scope" placeholder="Pipe size, quantity, code (B31.3 / API 1104), location, schedule"></textarea></label>
+            <label>Attach drawings or specs<input type="file" name="files" multiple></label>
+            <button class="btn primary" type="submit">Send request &rarr;</button>
+            <div id="ok">Thanks. This is a demo form, so nothing was sent. Connect it to email or a form service when the site goes live.</div>
+          </form>
+        </div>
+        <div class="panel info rv d3">
+          <p><b>Call</b><a href="tel:+12547156190">+1 254-715-6190</a></p>
+          <p><b>Email</b><a href="mailto:rfq@example.com" style="font-size:1.1rem">rfq@example.com</a><span class="muted" style="font-size:.78rem"> (sample address)</span></p>
+          <p><b>Hours</b><span class="muted">Mon to Fri, 7:00 am to 5:00 pm (sample)</span></p>
+          <p><b>Response</b><span class="muted">We reply to every RFQ within one business day.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 D &amp; D Piping Specialties Inc. All rights reserved.</span>
+    <span>Concept homepage with sample content. Not the live website.</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+  /* ---------- UI helpers (work even without WebGL) ---------- */
+  var bar=document.getElementById('bar');
+  function onScrollBar(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?scrollY/h*100:0)+'%';}
+  addEventListener('scroll',onScrollBar,{passive:true});onScrollBar();
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,end=+el.dataset.count,suf=el.dataset.suffix||'',t0=performance.now();
+    (function step(n){var p=Math.min((n-t0)/1400,1),v=Math.round(end*(1-Math.pow(1-p,3)));el.textContent=v.toLocaleString()+suf;if(p<1)requestAnimationFrame(step);})(t0);cio.unobserve(el);});},{threshold:.5});
+  document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el);});
+
+  document.querySelectorAll('.tilt').forEach(function(c){
+    c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(900px) rotateX('+(-y*6)+'deg) rotateY('+(x*8)+'deg) translateZ(0)';});
+    c.addEventListener('mouseleave',function(){c.style.transform='';});
+  });
+
+  document.getElementById('rfqForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';});
+
+  /* ---------- 3D scene ---------- */
+  if(typeof THREE==='undefined'){document.body.classList.add('no-gl');return;}
+  var canvas=document.getElementById('gl'),renderer;
+  try{renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,powerPreference:'high-performance'});}
+  catch(err){document.body.classList.add('no-gl');return;}
+
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  renderer.setSize(innerWidth,innerHeight,false);
+  renderer.outputEncoding=THREE.sRGBEncoding;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure=1.15;
+
+  var scene=new THREE.Scene();
+  scene.background=new THREE.Color(0x07090c);
+  scene.fog=new THREE.FogExp2(0x07090c,0.026);
+  var camera=new THREE.PerspectiveCamera(45,innerWidth/innerHeight,.1,200);
+
+  /* lights */
+  var sun=new THREE.DirectionalLight(0xffffff,1.25);sun.position.set(6,14,9);scene.add(sun);
+  var redL=new THREE.PointLight(0xe32119,4,50);redL.position.set(-8,2,5);scene.add(redL);
+  var blueL=new THREE.PointLight(0x5b8cff,2.5,50);blueL.position.set(16,6,6);scene.add(blueL);
+  scene.add(new THREE.HemisphereLight(0x9fb4cc,0x15181c,.5));
+
+  /* materials */
+  function mk(c,m,r){var x=new THREE.MeshStandardMaterial({color:c,metalness:m,roughness:r});x.emissive=new THREE.Color(0xe32119);x.emissiveIntensity=0;return x;}
+  var mats={carbon:mk(0x3b424b,.55,.42),stainless:mk(0x9ba5b0,.65,.3),inconel:mk(0x7a5f47,.6,.36)};
+  var darkMat=new THREE.MeshStandardMaterial({color:0x3a414a,metalness:.45,roughness:.5});
+  var boltMat=new THREE.MeshStandardMaterial({color:0x9aa3ac,metalness:.6,roughness:.4});
+  var redMat=new THREE.MeshStandardMaterial({color:0xe32119,metalness:.3,roughness:.45,emissive:0x330000});
+  var pulseMat=new THREE.MeshBasicMaterial({color:0xff4a3d});pulseMat.toneMapped=false;
+
+  var Y=new THREE.Vector3(0,1,0),Z=new THREE.Vector3(0,0,1);
+  var world=new THREE.Group();scene.add(world);
+  var pipes=[];
+
+  function flange(g,pos,dir,r,mat){
+    var t=r*.42,f=new THREE.Group();
+    f.add(new THREE.Mesh(new THREE.CylinderGeometry(r*1.8,r*1.8,t,40),mat));
+    var bg=new THREE.CylinderGeometry(r*.13,r*.13,t*1.5,8);
+    for(var i=0;i<8;i++){var a=i/8*Math.PI*2,b=new THREE.Mesh(bg,boltMat);b.position.set(Math.cos(a)*r*1.4,0,Math.sin(a)*r*1.4);f.add(b);}
+    f.position.copy(pos);f.quaternion.setFromUnitVectors(Y,dir);g.add(f);
+  }
+
+  function buildPipe(pts,r,mat,bend,speed){
+    var g=new THREE.Group(),P=pts.map(function(a){return new THREE.Vector3(a[0],a[1],a[2]);}),segs=[],cur=P[0].clone();
+    function straight(a,b){
+      var L=a.distanceTo(b);if(L<.02)return;
+      var d=b.clone().sub(a).normalize(),m=new THREE.Mesh(new THREE.CylinderGeometry(r,r,L,32),mat);
+      m.position.copy(a).add(b).multiplyScalar(.5);m.quaternion.setFromUnitVectors(Y,d);g.add(m);
+      segs.push(new THREE.LineCurve3(a.clone(),b.clone()));
+      if(L>2.6){flange(g,a.clone().addScaledVector(d,.55),d,r,mat);flange(g,b.clone().addScaledVector(d,-.55),d,r,mat);}
+    }
+    for(var i=1;i<P.length;i++){
+      var prev=P[i-1],c=P[i],next=P[i+1];
+      if(next){
+        var d1=c.clone().sub(prev).normalize(),d2=next.clone().sub(c).normalize();
+        var b=Math.min(bend,c.distanceTo(prev)/2.3,c.distanceTo(next)/2.3);
+        var end=c.clone().addScaledVector(d1,-b),after=c.clone().addScaledVector(d2,b);
+        straight(cur,end);
+        var cv=new THREE.QuadraticBezierCurve3(end,c.clone(),after);
+        g.add(new THREE.Mesh(new THREE.TubeGeometry(cv,22,r,32,false),mat));segs.push(cv);
+        cur=after;
+      }else straight(cur,c);
+    }
+    var path=new THREE.CurvePath();segs.forEach(function(s){path.add(s);});
+    var n=7,pm=new THREE.InstancedMesh(new THREE.TorusGeometry(r*1.12,r*.07,8,36),pulseMat,n);
+    pm.frustumCulled=false;g.add(pm);
+    world.add(g);
+    pipes.push({path:path,pm:pm,n:n,len:path.getLength(),speed:speed});
+  }
+
+  buildPipe([[-24,0,0],[9,0,0],[9,5,0],[19,5,0],[19,5,-8],[28,5,-8]],.55,mats.carbon,1.7,2.6);
+  buildPipe([[-24,-2.4,-3.5],[-8,-2.4,-3.5],[-8,-2.4,3.5],[12,-2.4,3.5],[12,.8,3.5],[28,.8,3.5]],.38,mats.stainless,1.3,3.2);
+  buildPipe([[-24,2.8,-2.5],[-12,2.8,-2.5],[-12,6.6,-2.5],[2,6.6,-2.5],[2,6.6,-7],[16,6.6,-7]],.3,mats.inconel,1.1,2.2);
+  buildPipe([[-14,-7.5,1.5],[-14,1.8,1.5],[-4,1.8,1.5],[-4,1.8,5],[10,1.8,5]],.45,mats.carbon,1.4,2.4);
+  buildPipe([[10,-7.5,-2],[10,-1.5,-2],[22,-1.5,-2],[22,3,-2]],.3,mats.stainless,1.1,2.8);
+  buildPipe([[-24,-5,-6],[-2,-5,-6],[-2,-5,-1.2],[6,-5,-1.2]],.4,mats.inconel,1.3,2.0);
+
+  /* supports */
+  [-17,-10,-4].forEach(function(x){
+    var s=new THREE.Mesh(new THREE.BoxGeometry(.38,7.4,.38),darkMat);s.position.set(x,-4.4,0);world.add(s);
+    var c=new THREE.Mesh(new THREE.BoxGeometry(1.8,.3,.9),darkMat);c.position.set(x,-.85,0);world.add(c);
+    var base=new THREE.Mesh(new THREE.BoxGeometry(1.4,.2,1.4),darkMat);base.position.set(x,-8.1,0);world.add(base);
+  });
+
+  /* gate valve on the hero pipe */
+  var wheel;
+  (function(){
+    var r=.55,g=new THREE.Group();g.position.set(3.4,0,0);
+    function cyl(rt,rb,h,mat,seg){return new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,seg||28),mat);}
+    var body=new THREE.Mesh(new THREE.SphereGeometry(r*2.1,32,24),darkMat);body.scale.set(1.35,1,1);g.add(body);
+    var stub=cyl(r*1.5,r*1.5,r*7,darkMat);stub.rotation.z=Math.PI/2;g.add(stub);
+    [-1,1].forEach(function(s){var f=cyl(r*2.1,r*2.1,r*.5,darkMat,36);f.rotation.z=Math.PI/2;f.position.x=s*r*3.4;g.add(f);});
+    var bon=cyl(r*1.1,r*1.5,r*2.6,darkMat);bon.position.y=r*3;g.add(bon);
+    var cap=cyl(r*1.5,r*1.5,r*.4,darkMat);cap.position.y=r*4.4;g.add(cap);
+    var stem=cyl(r*.18,r*.18,r*3.4,mats.stainless,12);stem.position.y=r*5.9;g.add(stem);
+    wheel=new THREE.Group();wheel.position.y=r*7.3;
+    var tor=new THREE.Mesh(new THREE.TorusGeometry(r*2.1,r*.22,16,56),redMat);tor.rotation.x=Math.PI/2;wheel.add(tor);
+    var s1=cyl(r*.12,r*.12,r*4.2,redMat,8);s1.rotation.z=Math.PI/2;wheel.add(s1);
+    var s2=cyl(r*.12,r*.12,r*4.2,redMat,8);s2.rotation.x=Math.PI/2;wheel.add(s2);
+    wheel.add(new THREE.Mesh(new THREE.SphereGeometry(r*.4,16,12),redMat));
+    g.add(wheel);world.add(g);
+  })();
+
+  /* floor grid + dust */
+  var grid=new THREE.GridHelper(140,70,0x1c2633,0x111821);grid.position.y=-8.2;scene.add(grid);
+  var DN=420,dg=new THREE.BufferGeometry(),dp=new Float32Array(DN*3);
+  for(var i=0;i<DN;i++){dp[i*3]=(Math.random()-.5)*70;dp[i*3+1]=Math.random()*22-8;dp[i*3+2]=(Math.random()-.5)*40;}
+  dg.setAttribute('position',new THREE.BufferAttribute(dp,3));
+  var dust=new THREE.Points(dg,new THREE.PointsMaterial({color:0x9fb2c8,size:.07,transparent:true,opacity:.55,depthWrite:false}));
+  dust.frustumCulled=false;scene.add(dust);
+
+  /* welding sparks */
+  var SN=170,sg=new THREE.BufferGeometry(),sPos=new Float32Array(SN*3),sVel=new Float32Array(SN*3),sLife=new Float32Array(SN);
+  for(var i=0;i<SN;i++){sPos[i*3+1]=-999;}
+  sg.setAttribute('position',new THREE.BufferAttribute(sPos,3));
+  var sparks=new THREE.Points(sg,new THREE.PointsMaterial({color:0xffa23a,size:.17,transparent:true,opacity:.95,blending:THREE.AdditiveBlending,depthWrite:false}));
+  sparks.frustumCulled=false;scene.add(sparks);
+  var weld=new THREE.Vector3(7,.62,0);
+  var weldLight=new THREE.PointLight(0xffa040,0,12);weldLight.position.set(7,1.6,0);scene.add(weldLight);
+  function resetSpark(i){var a=Math.random()*Math.PI*2,s=1.2+Math.random()*3.4;
+    sPos[i*3]=weld.x;sPos[i*3+1]=weld.y;sPos[i*3+2]=weld.z;
+    sVel[i*3]=Math.cos(a)*s;sVel[i*3+1]=2.2+Math.random()*4.2;sVel[i*3+2]=Math.sin(a)*s;sLife[i]=.5+Math.random()*.9;}
+
+  /* camera path driven by scroll */
+  var keys=[
+    {p:[-1.5,2.6,15],l:[-1,.6,0]},
+    {p:[-10,3.5,10],l:[-6,1,0]},
+    {p:[14,1.5,9],l:[9,2.5,0]},
+    {p:[3,13,5],l:[3,0,0]},
+    {p:[-17,-1,7],l:[-6,.5,0]},
+    {p:[17,6,14],l:[10,3,-2]},
+    {p:[2,3,22],l:[3,1,0]}
+  ];
+  var cp=new THREE.CatmullRomCurve3(keys.map(function(k){return new THREE.Vector3(k.p[0],k.p[1],k.p[2]);}),false,'centripetal');
+  var cl=new THREE.CatmullRomCurve3(keys.map(function(k){return new THREE.Vector3(k.l[0],k.l[1],k.l[2]);}),false,'centripetal');
+  var cams=[].slice.call(document.querySelectorAll('[data-cam]')),ys=[];
+  function layout(){
+    var max=Math.max(1,document.documentElement.scrollHeight-innerHeight);
+    ys=cams.map(function(s){return s.offsetTop+s.offsetHeight/2-innerHeight/2;});
+    ys[0]=0;
+    for(var i=1;i<ys.length;i++){ys[i]=Math.max(ys[i],ys[i-1]+1);}
+    if(ys[ys.length-1]>max){var k=max/ys[ys.length-1];for(var j=1;j<ys.length;j++)ys[j]*=k;}
+  }
+  function camF(sy){
+    if(sy<=ys[0])return 0;
+    for(var i=0;i<ys.length-1;i++){
+      if(sy<ys[i+1]){var t=(sy-ys[i])/(ys[i+1]-ys[i]);t=t*t*(3-2*t);return i+t;}
+    }
+    return ys.length-1;
+  }
+  layout();addEventListener('load',layout);
+
+  /* material highlight from cards */
+  var hl=null;
+  document.querySelectorAll('[data-mat]').forEach(function(el){
+    el.addEventListener('mouseenter',function(){hl=el.dataset.mat;});
+    el.addEventListener('mouseleave',function(){hl=null;});
+    el.addEventListener('click',function(){hl=el.dataset.mat;setTimeout(function(){hl=null;},1800);});
+  });
+
+  var mx=0,my=0,smx=0,smy=0;
+  addEventListener('mousemove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;},{passive:true});
+
+  function resize(){
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+    renderer.setSize(innerWidth,innerHeight,false);
+    camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();layout();
+  }
+  addEventListener('resize',resize);resize();
+
+  var last=performance.now(),sp=scrollY,qa=new THREE.Quaternion(),m4=new THREE.Matrix4(),one=new THREE.Vector3(1,1,1),tmp=new THREE.Vector3();
+  var P=new THREE.Vector3(),L=new THREE.Vector3();
+
+  function tick(now){
+    var dt=Math.min((now-last)/1000,.05);last=now;var t=now/1000;
+    sp+=(window.scrollY-sp)*Math.min(1,dt*5);
+    smx+=(mx-smx)*Math.min(1,dt*3);smy+=(my-smy)*Math.min(1,dt*3);
+
+    var f=Math.min(1,Math.max(0,camF(sp)/(keys.length-1)));
+    cp.getPoint(f,P);cl.getPoint(f,L);
+    var fac=camera.aspect<1?1.55:1;
+    P.sub(L).multiplyScalar(fac).add(L);
+    P.x+=smx*1.6;P.y-=smy*1.0;
+    camera.position.copy(P);camera.lookAt(L);
+
+    for(var k=0;k<pipes.length;k++){
+      var pp=pipes[k];
+      for(var i=0;i<pp.n;i++){
+        var u=((t*pp.speed/pp.len)+i/pp.n)%1;
+        pp.path.getPointAt(u,tmp);var tg=pp.path.getTangentAt(u);
+        qa.setFromUnitVectors(Z,tg);m4.compose(tmp,qa,one);pp.pm.setMatrixAt(i,m4);
+      }
+      pp.pm.instanceMatrix.needsUpdate=true;
+    }
+
+    for(var key in mats){var tgt=(hl===key)?.75:0;mats[key].emissiveIntensity+=(tgt-mats[key].emissiveIntensity)*Math.min(1,dt*8);}
+
+    wheel.rotation.y=t*.5;
+
+    var welding=(t%5)<3.2;
+    weldLight.intensity=welding?2+Math.random()*5:0;
+    for(var s=0;s<SN;s++){
+      if(sLife[s]<=0){if(welding)resetSpark(s);else sPos[s*3+1]=-999;}
+      else{sLife[s]-=dt;sVel[s*3+1]-=9*dt;sPos[s*3]+=sVel[s*3]*dt;sPos[s*3+1]+=sVel[s*3+1]*dt;sPos[s*3+2]+=sVel[s*3+2]*dt;}
+    }
+    sg.attributes.position.needsUpdate=true;
+
+    var da=dg.attributes.position.array;
+    for(var d=0;d<DN;d++){da[d*3+1]+=dt*.12;if(da[d*3+1]>14)da[d*3+1]=-8;}
+    dg.attributes.position.needsUpdate=true;
+
+    redL.intensity=4+Math.sin(t*1.3)*.9;
+    renderer.render(scene,camera);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
